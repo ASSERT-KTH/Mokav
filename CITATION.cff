@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: Mokav
+repository-code: https://github.com/ASSERT-KTH/Mokav
+authors:
+- family-names: Etemadi
+  given-names: Khashayar
+- family-names: Mohammadi
+  given-names: Bardia
+- family-names: Su
+  given-names: Zhendong
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: 'Mokav: Execution-driven differential testing with LLMs'
+  authors:
+  - family-names: Etemadi
+    given-names: Khashayar
+  - family-names: Mohammadi
+    given-names: Bardia
+  - family-names: Su
+    given-names: Zhendong
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2025
+  journal: Journal of Systems and Software
+  doi: 10.1016/j.jss.2025.112571
+  url: https://arxiv.org/abs/2406.10375
+  identifiers:
+  - type: other
+    value: arXiv:2406.10375
